@@ -1,0 +1,16 @@
+{
+  "name": "mines-game-demo",
+  "version": "1.0.0",
+  "description": "Free 5x5 mines game demo with live bust probability, fair multiplier and a seed verifier.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "table": "node examples/table.mjs",
+    "verify": "node examples/verify.mjs",
+    "simulate": "node examples/simulate.mjs",
+    "serve": "python3 -m http.server 8000"
+  }
+}

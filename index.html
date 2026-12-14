@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mines Game Demo: Free 5x5 Board With Live Odds and a Seed Verifier</title>
+  <meta name="description" content="Free mines game demo on a 5x5 board. Every hidden tile shows its bust chance and the multiplier if it is safe, and each round can be rebuilt from its seeds.">
+  <link rel="canonical" href="https://labelgeneraltypify.github.io/mines-game-demo/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mines Game Demo: Free 5x5 Board With Live Odds">
+  <meta property="og:description" content="Bust chance and fair multiplier on every tile, seeded mine placement and a verifier. No stake, no sign-up.">
+  <meta property="og:url" content="https://labelgeneraltypify.github.io/mines-game-demo/">
+  <meta property="og:image" content="https://labelgeneraltypify.github.io/mines-game-demo/assets/banner.webp">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Crect width=%2716%27 height=%2716%27 rx=%273%27 fill=%27%230B1426%27/%3E%3Cpath d=%27M8 3l5 5-5 5-5-5z%27 fill=%27%2300E5FF%27/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Mines game demo",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Web",
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "url": "https://labelgeneraltypify.github.io/mines-game-demo/",
+    "description": "Free 5x5 mines game demo with the bust chance and multiplier on every hidden tile, HMAC-SHA256 seeded mine placement and an in-browser verifier.",
+    "license": "https://opensource.org/licenses/MIT"
+  }
+  </script>
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <header>
+    <p class="age">18+ · No money involved. Gambling involves risk; play responsibly.</p>
+    <h1>Mines game demo</h1>
+    <p class="lead">A 5x5 board with hidden mines. Each hidden tile shows the chance that it is a mine and the multiplier you would reach if it is safe. Mines are placed from seeds before your first click, so every round can be rebuilt below.</p>
+    <nav><a href="#play">Play</a> <a href="#verify">Verify a round</a> <a href="https://github.com/LabelGeneralTypify/mines-game-demo">Source</a></nav>
+  </header>
+
+  <main>
+    <section id="play" aria-labelledby="play-h">
+      <h2 id="play-h">Play</h2>
+      <div class="controls">
+        <label>Mines
+          <select id="mines"></select>
+        </label>
+        <button id="start" type="button">New round</button>
+        <button id="cashout" type="button" disabled>Cash out</button>
+      </div>
+
+      <div class="layout">
+        <div>
+          <div id="board" class="board" role="grid" aria-label="Mines board, 5 by 5"></div>
+          <p class="legend"><span class="risk">red</span> chance this tile is a mine · <span class="pay">cyan</span> multiplier if it is safe</p>
+        </div>
+        <aside class="panel" aria-live="polite">
+          <dl>
+            <dt>Status</dt><dd id="status">Pick a mine count and start a round.</dd>
+            <dt>Safe tiles opened</dt><dd id="opened">0</dd>
+            <dt>Next click is a mine</dt><dd id="bust">-</dd>
+            <dt>Chance of getting this far</dt><dd id="reach">-</dd>
+            <dt>Multiplier now</dt><dd id="mult">-</dd>
+          </dl>
+          <h3>This session</h3>
+          <dl>
+            <dt>Rounds</dt><dd id="s-rounds">0</dd>
+            <dt>Average return per round</dt><dd id="s-avg">-</dd>
+            <dt>What the multipliers are built on</dt><dd>0.97</dd>
+          </dl>
+        </aside>
+      </div>
+
+      <div class="seeds">
+        <h3>Seeds for the next round</h3>
+        <dl>
+          <dt>Server seed commitment (SHA-256)</dt><dd><code id="commit">-</code></dd>
+          <dt><label for="client">Client seed</label></dt><dd><input id="client" spellcheck="false" autocomplete="off"></dd>
+          <dt>Nonce</dt><dd id="nonce">0</dd>
+        </dl>
+        <button id="rotate" type="button">Reveal server seed and start a new pair</button>
+        <p class="note">The server seed stays hidden while you play on it. Revealing it closes the pair, adds its rounds to the list below and starts a fresh seed with nonce 0. Change the client seed any time before a round.</p>
+      </div>
+    </section>
+
+    <section id="verify" aria-labelledby="verify-h">
+      <h2 id="verify-h">Verify a round</h2>
+      <form id="vform" class="vform">
+        <label>Server seed (revealed)<input name="serverSeed" required spellcheck="false" value="server seed"></label>
+        <label>Commitment shown before play (optional)<input name="serverHash" spellcheck="false" value="a4e53dc2f480b8fce6fe688b1317658b446299df23ad533394406427c8c19557"></label>
+        <label>Client seed<input name="clientSeed" spellcheck="false" value="client seed"></label>
+        <div class="pair">
+          <label>Nonce<input name="nonce" type="number" min="0" step="1" value="1"></label>
+          <label>Mines<input name="mines" type="number" min="1" max="24" step="1" value="3"></label>
+        </div>
+        <button type="submit">Rebuild the board</button>
+      </form>
+      <div id="vout" class="vout" aria-live="polite"></div>
+
+      <h3>Rounds on revealed seeds</h3>
+      <table id="history">
+        <thead><tr><th>Nonce</th><th>Mines</th><th>Result</th><th>Mine tiles</th><th>Recomputed</th></tr></thead>
+        <tbody><tr><td colspan="5">Reveal a server seed to check the rounds you played on it.</td></tr></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Mine placement: HMAC-SHA256 keyed with the server seed over <code>client_seed:nonce:round</code>, 4 bytes per pick, tiles 0 to 24 left to right and top to bottom. Everything runs in your browser; nothing is sent anywhere. MIT licence.</p>
+  </footer>
+</body>
+</html>

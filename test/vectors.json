@@ -1,0 +1,1890 @@
+{
+ "placements": [
+  {
+   "serverSeed": "server seed",
+   "clientSeed": "client seed",
+   "nonce": 1,
+   "mines": 1,
+   "serverHash": "a4e53dc2f480b8fce6fe688b1317658b446299df23ad533394406427c8c19557",
+   "tiles": [
+    18
+   ]
+  },
+  {
+   "serverSeed": "server seed",
+   "clientSeed": "client seed",
+   "nonce": 1,
+   "mines": 3,
+   "serverHash": "a4e53dc2f480b8fce6fe688b1317658b446299df23ad533394406427c8c19557",
+   "tiles": [
+    18,
+    15,
+    5
+   ]
+  },
+  {
+   "serverSeed": "server seed",
+   "clientSeed": "client seed",
+   "nonce": 1,
+   "mines": 5,
+   "serverHash": "a4e53dc2f480b8fce6fe688b1317658b446299df23ad533394406427c8c19557",
+   "tiles": [
+    18,
+    15,
+    5,
+    22,
+    12
+   ]
+  },
+  {
+   "serverSeed": "server seed",
+   "clientSeed": "client seed",
+   "nonce": 1,
+   "mines": 10,
+   "serverHash": "a4e53dc2f480b8fce6fe688b1317658b446299df23ad533394406427c8c19557",
+   "tiles": [
+    18,
+    15,
+    5,
+    22,
+    12,
+    21,
+    14,
+    13,
+    24,
+    1
+   ]
+  },
+  {
+   "serverSeed": "server seed",
+   "clientSeed": "client seed",
+   "nonce": 1,
+   "mines": 24,
+   "serverHash": "a4e53dc2f480b8fce6fe688b1317658b446299df23ad533394406427c8c19557",
+   "tiles": [
+    18,
+    15,
+    5,
+    22,
+    12,
+    21,
+    14,
+    13,
+    24,
+    1,
+    0,
+    17,
+    23,
+    20,
+    6,
+    19,
+    16,
+    9,
+    2,
+    4,
+    10,
+    3,
+    8,
+    11
+   ]
+  },
+  {
+   "serverSeed": "demo-games-server-seed",
+   "clientSeed": "demo-games-client-seed",
+   "nonce": 0,
+   "mines": 1,
+   "serverHash": "392454757e38b001fa5c24101842f4825334f4459d4190d97b6c1a9648d05f7b",
+   "tiles": [
+    0
+   ]
+  },
+  {
+   "serverSeed": "demo-games-server-seed",
+   "clientSeed": "demo-games-client-seed",
+   "nonce": 0,
+   "mines": 3,
+   "serverHash": "392454757e38b001fa5c24101842f4825334f4459d4190d97b6c1a9648d05f7b",
+   "tiles": [
+    0,
+    8,
+    13
+   ]
+  },
+  {
+   "serverSeed": "demo-games-server-seed",
+   "clientSeed": "demo-games-client-seed",
+   "nonce": 0,
+   "mines": 5,
+   "serverHash": "392454757e38b001fa5c24101842f4825334f4459d4190d97b6c1a9648d05f7b",
+   "tiles": [
+    0,
+    8,
+    13,
+    24,
+    2
+   ]
+  },
+  {
+   "serverSeed": "demo-games-server-seed",
+   "clientSeed": "demo-games-client-seed",
+   "nonce": 0,
+   "mines": 10,
+   "serverHash": "392454757e38b001fa5c24101842f4825334f4459d4190d97b6c1a9648d05f7b",
+   "tiles": [
+    0,
+    8,
+    13,
+    24,
+    2,
+    15,
+    22,
+    20,
+    12,
+    14
+   ]
+  },
+  {
+   "serverSeed": "demo-games-server-seed",
+   "clientSeed": "demo-games-client-seed",
+   "nonce": 0,
+   "mines": 24,
+   "serverHash": "392454757e38b001fa5c24101842f4825334f4459d4190d97b6c1a9648d05f7b",
+   "tiles": [
+    0,
+    8,
+    13,
+    24,
+    2,
+    15,
+    22,
+    20,
+    12,
+    14,
+    11,
+    23,
+    17,
+    7,
+    21,
+    10,
+    9,
+    3,
+    1,
+    16,
+    5,
+    18,
+    4,
+    6
+   ]
+  },
+  {
+   "serverSeed": "mines-demo-server",
+   "clientSeed": "my-client-seed",
+   "nonce": 42,
+   "mines": 1,
+   "serverHash": "ba09d4a20386ab27b02d12cf6456ec076c7bac6cf56949482130e68440be95ed",
+   "tiles": [
+    14
+   ]
+  },
+  {
+   "serverSeed": "mines-demo-server",
+   "clientSeed": "my-client-seed",
+   "nonce": 42,
+   "mines": 3,
+   "serverHash": "ba09d4a20386ab27b02d12cf6456ec076c7bac6cf56949482130e68440be95ed",
+   "tiles": [
+    14,
+    11,
+    24
+   ]
+  },
+  {
+   "serverSeed": "mines-demo-server",
+   "clientSeed": "my-client-seed",
+   "nonce": 42,
+   "mines": 5,
+   "serverHash": "ba09d4a20386ab27b02d12cf6456ec076c7bac6cf56949482130e68440be95ed",
+   "tiles": [
+    14,
+    11,
+    24,
+    8,
+    17
+   ]
+  },
+  {
+   "serverSeed": "mines-demo-server",
+   "clientSeed": "my-client-seed",
+   "nonce": 42,
+   "mines": 10,
+   "serverHash": "ba09d4a20386ab27b02d12cf6456ec076c7bac6cf56949482130e68440be95ed",
+   "tiles": [
+    14,
+    11,
+    24,
+    8,
+    17,
+    1,
+    15,
+    3,
+    12,
+    5
+   ]
+  },
+  {
+   "serverSeed": "mines-demo-server",
+   "clientSeed": "my-client-seed",
+   "nonce": 42,
+   "mines": 24,
+   "serverHash": "ba09d4a20386ab27b02d12cf6456ec076c7bac6cf56949482130e68440be95ed",
+   "tiles": [
+    14,
+    11,
+    24,
+    8,
+    17,
+    1,
+    15,
+    3,
+    12,
+    5,
+    18,
+    13,
+    22,
+    16,
+    23,
+    2,
+    21,
+    9,
+    6,
+    19,
+    10,
+    4,
+    0,
+    7
+   ]
+  }
+ ],
+ "multipliers": [
+  {
+   "mines": 1,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 1,
+   "k": 1,
+   "hundredths": 101
+  },
+  {
+   "mines": 1,
+   "k": 2,
+   "hundredths": 105
+  },
+  {
+   "mines": 1,
+   "k": 3,
+   "hundredths": 110
+  },
+  {
+   "mines": 1,
+   "k": 4,
+   "hundredths": 115
+  },
+  {
+   "mines": 1,
+   "k": 5,
+   "hundredths": 121
+  },
+  {
+   "mines": 1,
+   "k": 6,
+   "hundredths": 127
+  },
+  {
+   "mines": 1,
+   "k": 7,
+   "hundredths": 134
+  },
+  {
+   "mines": 1,
+   "k": 8,
+   "hundredths": 142
+  },
+  {
+   "mines": 1,
+   "k": 9,
+   "hundredths": 151
+  },
+  {
+   "mines": 1,
+   "k": 10,
+   "hundredths": 161
+  },
+  {
+   "mines": 1,
+   "k": 11,
+   "hundredths": 173
+  },
+  {
+   "mines": 1,
+   "k": 12,
+   "hundredths": 186
+  },
+  {
+   "mines": 1,
+   "k": 13,
+   "hundredths": 202
+  },
+  {
+   "mines": 1,
+   "k": 14,
+   "hundredths": 220
+  },
+  {
+   "mines": 1,
+   "k": 15,
+   "hundredths": 242
+  },
+  {
+   "mines": 1,
+   "k": 16,
+   "hundredths": 269
+  },
+  {
+   "mines": 1,
+   "k": 17,
+   "hundredths": 303
+  },
+  {
+   "mines": 1,
+   "k": 18,
+   "hundredths": 346
+  },
+  {
+   "mines": 1,
+   "k": 19,
+   "hundredths": 404
+  },
+  {
+   "mines": 1,
+   "k": 20,
+   "hundredths": 485
+  },
+  {
+   "mines": 1,
+   "k": 21,
+   "hundredths": 606
+  },
+  {
+   "mines": 1,
+   "k": 22,
+   "hundredths": 808
+  },
+  {
+   "mines": 1,
+   "k": 23,
+   "hundredths": 1212
+  },
+  {
+   "mines": 1,
+   "k": 24,
+   "hundredths": 2425
+  },
+  {
+   "mines": 2,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 2,
+   "k": 1,
+   "hundredths": 105
+  },
+  {
+   "mines": 2,
+   "k": 2,
+   "hundredths": 115
+  },
+  {
+   "mines": 2,
+   "k": 3,
+   "hundredths": 125
+  },
+  {
+   "mines": 2,
+   "k": 4,
+   "hundredths": 138
+  },
+  {
+   "mines": 2,
+   "k": 5,
+   "hundredths": 153
+  },
+  {
+   "mines": 2,
+   "k": 6,
+   "hundredths": 170
+  },
+  {
+   "mines": 2,
+   "k": 7,
+   "hundredths": 190
+  },
+  {
+   "mines": 2,
+   "k": 8,
+   "hundredths": 213
+  },
+  {
+   "mines": 2,
+   "k": 9,
+   "hundredths": 242
+  },
+  {
+   "mines": 2,
+   "k": 10,
+   "hundredths": 277
+  },
+  {
+   "mines": 2,
+   "k": 11,
+   "hundredths": 319
+  },
+  {
+   "mines": 2,
+   "k": 12,
+   "hundredths": 373
+  },
+  {
+   "mines": 2,
+   "k": 13,
+   "hundredths": 440
+  },
+  {
+   "mines": 2,
+   "k": 14,
+   "hundredths": 529
+  },
+  {
+   "mines": 2,
+   "k": 15,
+   "hundredths": 646
+  },
+  {
+   "mines": 2,
+   "k": 16,
+   "hundredths": 808
+  },
+  {
+   "mines": 2,
+   "k": 17,
+   "hundredths": 1039
+  },
+  {
+   "mines": 2,
+   "k": 18,
+   "hundredths": 1385
+  },
+  {
+   "mines": 2,
+   "k": 19,
+   "hundredths": 1940
+  },
+  {
+   "mines": 2,
+   "k": 20,
+   "hundredths": 2910
+  },
+  {
+   "mines": 2,
+   "k": 21,
+   "hundredths": 4850
+  },
+  {
+   "mines": 2,
+   "k": 22,
+   "hundredths": 9700
+  },
+  {
+   "mines": 2,
+   "k": 23,
+   "hundredths": 29100
+  },
+  {
+   "mines": 3,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 3,
+   "k": 1,
+   "hundredths": 110
+  },
+  {
+   "mines": 3,
+   "k": 2,
+   "hundredths": 125
+  },
+  {
+   "mines": 3,
+   "k": 3,
+   "hundredths": 144
+  },
+  {
+   "mines": 3,
+   "k": 4,
+   "hundredths": 167
+  },
+  {
+   "mines": 3,
+   "k": 5,
+   "hundredths": 195
+  },
+  {
+   "mines": 3,
+   "k": 6,
+   "hundredths": 230
+  },
+  {
+   "mines": 3,
+   "k": 7,
+   "hundredths": 273
+  },
+  {
+   "mines": 3,
+   "k": 8,
+   "hundredths": 328
+  },
+  {
+   "mines": 3,
+   "k": 9,
+   "hundredths": 398
+  },
+  {
+   "mines": 3,
+   "k": 10,
+   "hundredths": 490
+  },
+  {
+   "mines": 3,
+   "k": 11,
+   "hundredths": 612
+  },
+  {
+   "mines": 3,
+   "k": 12,
+   "hundredths": 780
+  },
+  {
+   "mines": 3,
+   "k": 13,
+   "hundredths": 1014
+  },
+  {
+   "mines": 3,
+   "k": 14,
+   "hundredths": 1352
+  },
+  {
+   "mines": 3,
+   "k": 15,
+   "hundredths": 1859
+  },
+  {
+   "mines": 3,
+   "k": 16,
+   "hundredths": 2655
+  },
+  {
+   "mines": 3,
+   "k": 17,
+   "hundredths": 3983
+  },
+  {
+   "mines": 3,
+   "k": 18,
+   "hundredths": 6374
+  },
+  {
+   "mines": 3,
+   "k": 19,
+   "hundredths": 11155
+  },
+  {
+   "mines": 3,
+   "k": 20,
+   "hundredths": 22310
+  },
+  {
+   "mines": 3,
+   "k": 21,
+   "hundredths": 55775
+  },
+  {
+   "mines": 3,
+   "k": 22,
+   "hundredths": 223100
+  },
+  {
+   "mines": 4,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 4,
+   "k": 1,
+   "hundredths": 115
+  },
+  {
+   "mines": 4,
+   "k": 2,
+   "hundredths": 138
+  },
+  {
+   "mines": 4,
+   "k": 3,
+   "hundredths": 167
+  },
+  {
+   "mines": 4,
+   "k": 4,
+   "hundredths": 205
+  },
+  {
+   "mines": 4,
+   "k": 5,
+   "hundredths": 253
+  },
+  {
+   "mines": 4,
+   "k": 6,
+   "hundredths": 316
+  },
+  {
+   "mines": 4,
+   "k": 7,
+   "hundredths": 400
+  },
+  {
+   "mines": 4,
+   "k": 8,
+   "hundredths": 515
+  },
+  {
+   "mines": 4,
+   "k": 9,
+   "hundredths": 674
+  },
+  {
+   "mines": 4,
+   "k": 10,
+   "hundredths": 898
+  },
+  {
+   "mines": 4,
+   "k": 11,
+   "hundredths": 1225
+  },
+  {
+   "mines": 4,
+   "k": 12,
+   "hundredths": 1716
+  },
+  {
+   "mines": 4,
+   "k": 13,
+   "hundredths": 2478
+  },
+  {
+   "mines": 4,
+   "k": 14,
+   "hundredths": 3718
+  },
+  {
+   "mines": 4,
+   "k": 15,
+   "hundredths": 5843
+  },
+  {
+   "mines": 4,
+   "k": 16,
+   "hundredths": 9738
+  },
+  {
+   "mines": 4,
+   "k": 17,
+   "hundredths": 17529
+  },
+  {
+   "mines": 4,
+   "k": 18,
+   "hundredths": 35058
+  },
+  {
+   "mines": 4,
+   "k": 19,
+   "hundredths": 81803
+  },
+  {
+   "mines": 4,
+   "k": 20,
+   "hundredths": 245410
+  },
+  {
+   "mines": 4,
+   "k": 21,
+   "hundredths": 1227050
+  },
+  {
+   "mines": 5,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 5,
+   "k": 1,
+   "hundredths": 121
+  },
+  {
+   "mines": 5,
+   "k": 2,
+   "hundredths": 153
+  },
+  {
+   "mines": 5,
+   "k": 3,
+   "hundredths": 195
+  },
+  {
+   "mines": 5,
+   "k": 4,
+   "hundredths": 253
+  },
+  {
+   "mines": 5,
+   "k": 5,
+   "hundredths": 332
+  },
+  {
+   "mines": 5,
+   "k": 6,
+   "hundredths": 443
+  },
+  {
+   "mines": 5,
+   "k": 7,
+   "hundredths": 601
+  },
+  {
+   "mines": 5,
+   "k": 8,
+   "hundredths": 832
+  },
+  {
+   "mines": 5,
+   "k": 9,
+   "hundredths": 1179
+  },
+  {
+   "mines": 5,
+   "k": 10,
+   "hundredths": 1716
+  },
+  {
+   "mines": 5,
+   "k": 11,
+   "hundredths": 2574
+  },
+  {
+   "mines": 5,
+   "k": 12,
+   "hundredths": 4004
+  },
+  {
+   "mines": 5,
+   "k": 13,
+   "hundredths": 6507
+  },
+  {
+   "mines": 5,
+   "k": 14,
+   "hundredths": 11155
+  },
+  {
+   "mines": 5,
+   "k": 15,
+   "hundredths": 20450
+  },
+  {
+   "mines": 5,
+   "k": 16,
+   "hundredths": 40901
+  },
+  {
+   "mines": 5,
+   "k": 17,
+   "hundredths": 92028
+  },
+  {
+   "mines": 5,
+   "k": 18,
+   "hundredths": 245410
+  },
+  {
+   "mines": 5,
+   "k": 19,
+   "hundredths": 858935
+  },
+  {
+   "mines": 5,
+   "k": 20,
+   "hundredths": 5153610
+  },
+  {
+   "mines": 6,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 6,
+   "k": 1,
+   "hundredths": 127
+  },
+  {
+   "mines": 6,
+   "k": 2,
+   "hundredths": 170
+  },
+  {
+   "mines": 6,
+   "k": 3,
+   "hundredths": 230
+  },
+  {
+   "mines": 6,
+   "k": 4,
+   "hundredths": 316
+  },
+  {
+   "mines": 6,
+   "k": 5,
+   "hundredths": 443
+  },
+  {
+   "mines": 6,
+   "k": 6,
+   "hundredths": 633
+  },
+  {
+   "mines": 6,
+   "k": 7,
+   "hundredths": 925
+  },
+  {
+   "mines": 6,
+   "k": 8,
+   "hundredths": 1388
+  },
+  {
+   "mines": 6,
+   "k": 9,
+   "hundredths": 2145
+  },
+  {
+   "mines": 6,
+   "k": 10,
+   "hundredths": 3432
+  },
+  {
+   "mines": 6,
+   "k": 11,
+   "hundredths": 5720
+  },
+  {
+   "mines": 6,
+   "k": 12,
+   "hundredths": 10010
+  },
+  {
+   "mines": 6,
+   "k": 13,
+   "hundredths": 18591
+  },
+  {
+   "mines": 6,
+   "k": 14,
+   "hundredths": 37183
+  },
+  {
+   "mines": 6,
+   "k": 15,
+   "hundredths": 81803
+  },
+  {
+   "mines": 6,
+   "k": 16,
+   "hundredths": 204508
+  },
+  {
+   "mines": 6,
+   "k": 17,
+   "hundredths": 613525
+  },
+  {
+   "mines": 6,
+   "k": 18,
+   "hundredths": 2454100
+  },
+  {
+   "mines": 6,
+   "k": 19,
+   "hundredths": 17178700
+  },
+  {
+   "mines": 7,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 7,
+   "k": 1,
+   "hundredths": 134
+  },
+  {
+   "mines": 7,
+   "k": 2,
+   "hundredths": 190
+  },
+  {
+   "mines": 7,
+   "k": 3,
+   "hundredths": 273
+  },
+  {
+   "mines": 7,
+   "k": 4,
+   "hundredths": 400
+  },
+  {
+   "mines": 7,
+   "k": 5,
+   "hundredths": 601
+  },
+  {
+   "mines": 7,
+   "k": 6,
+   "hundredths": 925
+  },
+  {
+   "mines": 7,
+   "k": 7,
+   "hundredths": 1465
+  },
+  {
+   "mines": 7,
+   "k": 8,
+   "hundredths": 2397
+  },
+  {
+   "mines": 7,
+   "k": 9,
+   "hundredths": 4075
+  },
+  {
+   "mines": 7,
+   "k": 10,
+   "hundredths": 7245
+  },
+  {
+   "mines": 7,
+   "k": 11,
+   "hundredths": 13586
+  },
+  {
+   "mines": 7,
+   "k": 12,
+   "hundredths": 27172
+  },
+  {
+   "mines": 7,
+   "k": 13,
+   "hundredths": 58873
+  },
+  {
+   "mines": 7,
+   "k": 14,
+   "hundredths": 141296
+  },
+  {
+   "mines": 7,
+   "k": 15,
+   "hundredths": 388565
+  },
+  {
+   "mines": 7,
+   "k": 16,
+   "hundredths": 1295219
+  },
+  {
+   "mines": 7,
+   "k": 17,
+   "hundredths": 5828487
+  },
+  {
+   "mines": 7,
+   "k": 18,
+   "hundredths": 46627900
+  },
+  {
+   "mines": 8,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 8,
+   "k": 1,
+   "hundredths": 142
+  },
+  {
+   "mines": 8,
+   "k": 2,
+   "hundredths": 213
+  },
+  {
+   "mines": 8,
+   "k": 3,
+   "hundredths": 328
+  },
+  {
+   "mines": 8,
+   "k": 4,
+   "hundredths": 515
+  },
+  {
+   "mines": 8,
+   "k": 5,
+   "hundredths": 832
+  },
+  {
+   "mines": 8,
+   "k": 6,
+   "hundredths": 1388
+  },
+  {
+   "mines": 8,
+   "k": 7,
+   "hundredths": 2397
+  },
+  {
+   "mines": 8,
+   "k": 8,
+   "hundredths": 4315
+  },
+  {
+   "mines": 8,
+   "k": 9,
+   "hundredths": 8151
+  },
+  {
+   "mines": 8,
+   "k": 10,
+   "hundredths": 16303
+  },
+  {
+   "mines": 8,
+   "k": 11,
+   "hundredths": 34935
+  },
+  {
+   "mines": 8,
+   "k": 12,
+   "hundredths": 81517
+  },
+  {
+   "mines": 8,
+   "k": 13,
+   "hundredths": 211945
+  },
+  {
+   "mines": 8,
+   "k": 14,
+   "hundredths": 635835
+  },
+  {
+   "mines": 8,
+   "k": 15,
+   "hundredths": 2331395
+  },
+  {
+   "mines": 8,
+   "k": 16,
+   "hundredths": 11656975
+  },
+  {
+   "mines": 8,
+   "k": 17,
+   "hundredths": 104912775
+  },
+  {
+   "mines": 9,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 9,
+   "k": 1,
+   "hundredths": 151
+  },
+  {
+   "mines": 9,
+   "k": 2,
+   "hundredths": 242
+  },
+  {
+   "mines": 9,
+   "k": 3,
+   "hundredths": 398
+  },
+  {
+   "mines": 9,
+   "k": 4,
+   "hundredths": 674
+  },
+  {
+   "mines": 9,
+   "k": 5,
+   "hundredths": 1179
+  },
+  {
+   "mines": 9,
+   "k": 6,
+   "hundredths": 2145
+  },
+  {
+   "mines": 9,
+   "k": 7,
+   "hundredths": 4075
+  },
+  {
+   "mines": 9,
+   "k": 8,
+   "hundredths": 8151
+  },
+  {
+   "mines": 9,
+   "k": 9,
+   "hundredths": 17322
+  },
+  {
+   "mines": 9,
+   "k": 10,
+   "hundredths": 39594
+  },
+  {
+   "mines": 9,
+   "k": 11,
+   "hundredths": 98985
+  },
+  {
+   "mines": 9,
+   "k": 12,
+   "hundredths": 277158
+  },
+  {
+   "mines": 9,
+   "k": 13,
+   "hundredths": 900766
+  },
+  {
+   "mines": 9,
+   "k": 14,
+   "hundredths": 3603065
+  },
+  {
+   "mines": 9,
+   "k": 15,
+   "hundredths": 19816857
+  },
+  {
+   "mines": 9,
+   "k": 16,
+   "hundredths": 198168575
+  },
+  {
+   "mines": 10,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 10,
+   "k": 1,
+   "hundredths": 161
+  },
+  {
+   "mines": 10,
+   "k": 2,
+   "hundredths": 277
+  },
+  {
+   "mines": 10,
+   "k": 3,
+   "hundredths": 490
+  },
+  {
+   "mines": 10,
+   "k": 4,
+   "hundredths": 898
+  },
+  {
+   "mines": 10,
+   "k": 5,
+   "hundredths": 1716
+  },
+  {
+   "mines": 10,
+   "k": 6,
+   "hundredths": 3432
+  },
+  {
+   "mines": 10,
+   "k": 7,
+   "hundredths": 7245
+  },
+  {
+   "mines": 10,
+   "k": 8,
+   "hundredths": 16303
+  },
+  {
+   "mines": 10,
+   "k": 9,
+   "hundredths": 39594
+  },
+  {
+   "mines": 10,
+   "k": 10,
+   "hundredths": 105584
+  },
+  {
+   "mines": 10,
+   "k": 11,
+   "hundredths": 316752
+  },
+  {
+   "mines": 10,
+   "k": 12,
+   "hundredths": 1108635
+  },
+  {
+   "mines": 10,
+   "k": 13,
+   "hundredths": 4804086
+  },
+  {
+   "mines": 10,
+   "k": 14,
+   "hundredths": 28824520
+  },
+  {
+   "mines": 10,
+   "k": 15,
+   "hundredths": 317069720
+  },
+  {
+   "mines": 11,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 11,
+   "k": 1,
+   "hundredths": 173
+  },
+  {
+   "mines": 11,
+   "k": 2,
+   "hundredths": 319
+  },
+  {
+   "mines": 11,
+   "k": 3,
+   "hundredths": 612
+  },
+  {
+   "mines": 11,
+   "k": 4,
+   "hundredths": 1225
+  },
+  {
+   "mines": 11,
+   "k": 5,
+   "hundredths": 2574
+  },
+  {
+   "mines": 11,
+   "k": 6,
+   "hundredths": 5720
+  },
+  {
+   "mines": 11,
+   "k": 7,
+   "hundredths": 13586
+  },
+  {
+   "mines": 11,
+   "k": 8,
+   "hundredths": 34935
+  },
+  {
+   "mines": 11,
+   "k": 9,
+   "hundredths": 98985
+  },
+  {
+   "mines": 11,
+   "k": 10,
+   "hundredths": 316752
+  },
+  {
+   "mines": 11,
+   "k": 11,
+   "hundredths": 1187823
+  },
+  {
+   "mines": 11,
+   "k": 12,
+   "hundredths": 5543176
+  },
+  {
+   "mines": 11,
+   "k": 13,
+   "hundredths": 36030650
+  },
+  {
+   "mines": 11,
+   "k": 14,
+   "hundredths": 432367800
+  },
+  {
+   "mines": 12,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 12,
+   "k": 1,
+   "hundredths": 186
+  },
+  {
+   "mines": 12,
+   "k": 2,
+   "hundredths": 373
+  },
+  {
+   "mines": 12,
+   "k": 3,
+   "hundredths": 780
+  },
+  {
+   "mines": 12,
+   "k": 4,
+   "hundredths": 1716
+  },
+  {
+   "mines": 12,
+   "k": 5,
+   "hundredths": 4004
+  },
+  {
+   "mines": 12,
+   "k": 6,
+   "hundredths": 10010
+  },
+  {
+   "mines": 12,
+   "k": 7,
+   "hundredths": 27172
+  },
+  {
+   "mines": 12,
+   "k": 8,
+   "hundredths": 81517
+  },
+  {
+   "mines": 12,
+   "k": 9,
+   "hundredths": 277158
+  },
+  {
+   "mines": 12,
+   "k": 10,
+   "hundredths": 1108635
+  },
+  {
+   "mines": 12,
+   "k": 11,
+   "hundredths": 5543176
+  },
+  {
+   "mines": 12,
+   "k": 12,
+   "hundredths": 38802238
+  },
+  {
+   "mines": 12,
+   "k": 13,
+   "hundredths": 504429100
+  },
+  {
+   "mines": 13,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 13,
+   "k": 1,
+   "hundredths": 202
+  },
+  {
+   "mines": 13,
+   "k": 2,
+   "hundredths": 440
+  },
+  {
+   "mines": 13,
+   "k": 3,
+   "hundredths": 1014
+  },
+  {
+   "mines": 13,
+   "k": 4,
+   "hundredths": 2478
+  },
+  {
+   "mines": 13,
+   "k": 5,
+   "hundredths": 6507
+  },
+  {
+   "mines": 13,
+   "k": 6,
+   "hundredths": 18591
+  },
+  {
+   "mines": 13,
+   "k": 7,
+   "hundredths": 58873
+  },
+  {
+   "mines": 13,
+   "k": 8,
+   "hundredths": 211945
+  },
+  {
+   "mines": 13,
+   "k": 9,
+   "hundredths": 900766
+  },
+  {
+   "mines": 13,
+   "k": 10,
+   "hundredths": 4804086
+  },
+  {
+   "mines": 13,
+   "k": 11,
+   "hundredths": 36030650
+  },
+  {
+   "mines": 13,
+   "k": 12,
+   "hundredths": 504429100
+  },
+  {
+   "mines": 14,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 14,
+   "k": 1,
+   "hundredths": 220
+  },
+  {
+   "mines": 14,
+   "k": 2,
+   "hundredths": 529
+  },
+  {
+   "mines": 14,
+   "k": 3,
+   "hundredths": 1352
+  },
+  {
+   "mines": 14,
+   "k": 4,
+   "hundredths": 3718
+  },
+  {
+   "mines": 14,
+   "k": 5,
+   "hundredths": 11155
+  },
+  {
+   "mines": 14,
+   "k": 6,
+   "hundredths": 37183
+  },
+  {
+   "mines": 14,
+   "k": 7,
+   "hundredths": 141296
+  },
+  {
+   "mines": 14,
+   "k": 8,
+   "hundredths": 635835
+  },
+  {
+   "mines": 14,
+   "k": 9,
+   "hundredths": 3603065
+  },
+  {
+   "mines": 14,
+   "k": 10,
+   "hundredths": 28824520
+  },
+  {
+   "mines": 14,
+   "k": 11,
+   "hundredths": 432367800
+  },
+  {
+   "mines": 15,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 15,
+   "k": 1,
+   "hundredths": 242
+  },
+  {
+   "mines": 15,
+   "k": 2,
+   "hundredths": 646
+  },
+  {
+   "mines": 15,
+   "k": 3,
+   "hundredths": 1859
+  },
+  {
+   "mines": 15,
+   "k": 4,
+   "hundredths": 5843
+  },
+  {
+   "mines": 15,
+   "k": 5,
+   "hundredths": 20450
+  },
+  {
+   "mines": 15,
+   "k": 6,
+   "hundredths": 81803
+  },
+  {
+   "mines": 15,
+   "k": 7,
+   "hundredths": 388565
+  },
+  {
+   "mines": 15,
+   "k": 8,
+   "hundredths": 2331395
+  },
+  {
+   "mines": 15,
+   "k": 9,
+   "hundredths": 19816857
+  },
+  {
+   "mines": 15,
+   "k": 10,
+   "hundredths": 317069720
+  },
+  {
+   "mines": 16,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 16,
+   "k": 1,
+   "hundredths": 269
+  },
+  {
+   "mines": 16,
+   "k": 2,
+   "hundredths": 808
+  },
+  {
+   "mines": 16,
+   "k": 3,
+   "hundredths": 2655
+  },
+  {
+   "mines": 16,
+   "k": 4,
+   "hundredths": 9738
+  },
+  {
+   "mines": 16,
+   "k": 5,
+   "hundredths": 40901
+  },
+  {
+   "mines": 16,
+   "k": 6,
+   "hundredths": 204508
+  },
+  {
+   "mines": 16,
+   "k": 7,
+   "hundredths": 1295219
+  },
+  {
+   "mines": 16,
+   "k": 8,
+   "hundredths": 11656975
+  },
+  {
+   "mines": 16,
+   "k": 9,
+   "hundredths": 198168575
+  },
+  {
+   "mines": 17,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 17,
+   "k": 1,
+   "hundredths": 303
+  },
+  {
+   "mines": 17,
+   "k": 2,
+   "hundredths": 1039
+  },
+  {
+   "mines": 17,
+   "k": 3,
+   "hundredths": 3983
+  },
+  {
+   "mines": 17,
+   "k": 4,
+   "hundredths": 17529
+  },
+  {
+   "mines": 17,
+   "k": 5,
+   "hundredths": 92028
+  },
+  {
+   "mines": 17,
+   "k": 6,
+   "hundredths": 613525
+  },
+  {
+   "mines": 17,
+   "k": 7,
+   "hundredths": 5828487
+  },
+  {
+   "mines": 17,
+   "k": 8,
+   "hundredths": 104912775
+  },
+  {
+   "mines": 18,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 18,
+   "k": 1,
+   "hundredths": 346
+  },
+  {
+   "mines": 18,
+   "k": 2,
+   "hundredths": 1385
+  },
+  {
+   "mines": 18,
+   "k": 3,
+   "hundredths": 6374
+  },
+  {
+   "mines": 18,
+   "k": 4,
+   "hundredths": 35058
+  },
+  {
+   "mines": 18,
+   "k": 5,
+   "hundredths": 245410
+  },
+  {
+   "mines": 18,
+   "k": 6,
+   "hundredths": 2454100
+  },
+  {
+   "mines": 18,
+   "k": 7,
+   "hundredths": 46627900
+  },
+  {
+   "mines": 19,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 19,
+   "k": 1,
+   "hundredths": 404
+  },
+  {
+   "mines": 19,
+   "k": 2,
+   "hundredths": 1940
+  },
+  {
+   "mines": 19,
+   "k": 3,
+   "hundredths": 11155
+  },
+  {
+   "mines": 19,
+   "k": 4,
+   "hundredths": 81803
+  },
+  {
+   "mines": 19,
+   "k": 5,
+   "hundredths": 858935
+  },
+  {
+   "mines": 19,
+   "k": 6,
+   "hundredths": 17178700
+  },
+  {
+   "mines": 20,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 20,
+   "k": 1,
+   "hundredths": 485
+  },
+  {
+   "mines": 20,
+   "k": 2,
+   "hundredths": 2910
+  },
+  {
+   "mines": 20,
+   "k": 3,
+   "hundredths": 22310
+  },
+  {
+   "mines": 20,
+   "k": 4,
+   "hundredths": 245410
+  },
+  {
+   "mines": 20,
+   "k": 5,
+   "hundredths": 5153610
+  },
+  {
+   "mines": 21,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 21,
+   "k": 1,
+   "hundredths": 606
+  },
+  {
+   "mines": 21,
+   "k": 2,
+   "hundredths": 4850
+  },
+  {
+   "mines": 21,
+   "k": 3,
+   "hundredths": 55775
+  },
+  {
+   "mines": 21,
+   "k": 4,
+   "hundredths": 1227050
+  },
+  {
+   "mines": 22,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 22,
+   "k": 1,
+   "hundredths": 808
+  },
+  {
+   "mines": 22,
+   "k": 2,
+   "hundredths": 9700
+  },
+  {
+   "mines": 22,
+   "k": 3,
+   "hundredths": 223100
+  },
+  {
+   "mines": 23,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 23,
+   "k": 1,
+   "hundredths": 1212
+  },
+  {
+   "mines": 23,
+   "k": 2,
+   "hundredths": 29100
+  },
+  {
+   "mines": 24,
+   "k": 0,
+   "hundredths": 100
+  },
+  {
+   "mines": 24,
+   "k": 1,
+   "hundredths": 2425
+  }
+ ]
+}
